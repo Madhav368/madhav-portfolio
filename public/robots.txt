@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://madhavaggarwal.vercel.app/sitemap.xml

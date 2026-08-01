@@ -1,0 +1,13 @@
+{
+  "name": "Madhav Aggarwal — Software Engineer",
+  "short_name": "Madhav A.",
+  "description": "Portfolio of Madhav Aggarwal, full-stack developer and problem solver.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05060a",
+  "theme_color": "#05060a",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
