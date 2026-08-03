@@ -6,117 +6,211 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 16 0 R /F4 17 0 R >> >> /Contents 4 0 R /Annots [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R] >>
 endobj
 4 0 obj
-<< /Length 7809 >>
+<< /Length 11776 >>
 stream
-BT 0.10 0.11 0.14 rg /F2 21 Tf 1 0 0 1 44.00 797.89 Tm (Madhav Aggarwal) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9.5 Tf 1 0 0 1 44.00 782.89 Tm (Software Engineer | Full Stack Developer | Problem Solver) Tj ET
-BT 0.35 0.37 0.42 rg /F1 8.4 Tf 1 0 0 1 44.00 769.89 Tm (madhav23aggarwal@gmail.com  ·  New Delhi, India) Tj ET
-BT 0.35 0.37 0.42 rg /F1 8.4 Tf 1 0 0 1 44.00 758.89 Tm (github.com/Madhav368  ·  linkedin.com/in/madhav-aggarwal-b6a46a323  ·  leetcode.com/u/madhavaggarwal23) Tj ET
-0.31 0.33 0.86 RG 1.1 w 44 749.89 m 551.28 749.89 l S
-BT 0.31 0.33 0.86 rg /F2 9.5 Tf 1 0 0 1 44.00 729.89 Tm (SUMMARY) Tj ET
-0.85 0.86 0.89 RG 0.7 w 44 724.89 m 551.28 724.89 l S
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 44.00 712.89 Tm (B.Tech student at NSUT passionate about building scalable full-stack applications and solving challenging algorithmic) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 44.00 701.39 Tm (problems. Focused on the MERN stack and Generative AI, with 1200+ LeetCode problems solved and two production) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 44.00 689.89 Tm (applications shipped end to end.) Tj ET
-BT 0.31 0.33 0.86 rg /F2 9.5 Tf 1 0 0 1 44.00 658.39 Tm (EDUCATION) Tj ET
-0.85 0.86 0.89 RG 0.7 w 44 653.39 m 551.28 653.39 l S
-BT 0.10 0.11 0.14 rg /F2 10 Tf 1 0 0 1 44.00 641.39 Tm (Netaji Subhas University of Technology) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 501.24 641.39 Tm (2024 — 2028) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 44.00 629.39 Tm (B.Tech, Computer Science & Engineering \(Data Science\) — CGPA 8.15 / 10.0) Tj ET
-BT 0.31 0.33 0.86 rg /F2 9.5 Tf 1 0 0 1 44.00 597.89 Tm (TECHNICAL SKILLS) Tj ET
-0.85 0.86 0.89 RG 0.7 w 44 592.89 m 551.28 592.89 l S
-BT 0.10 0.11 0.14 rg /F2 9 Tf 1 0 0 1 44.00 580.89 Tm (Languages: ) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 97.01 580.89 Tm (Java, JavaScript, C++) Tj ET
-BT 0.10 0.11 0.14 rg /F2 9 Tf 1 0 0 1 44.00 569.39 Tm (Frontend: ) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 88.50 569.39 Tm (React, Tailwind CSS, HTML5, CSS3) Tj ET
-BT 0.10 0.11 0.14 rg /F2 9 Tf 1 0 0 1 44.00 557.89 Tm (Backend: ) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 87.01 557.89 Tm (Node.js, Express, MongoDB, REST APIs, JWT / Auth) Tj ET
-BT 0.10 0.11 0.14 rg /F2 9 Tf 1 0 0 1 44.00 546.39 Tm (AI & GenAI: ) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 96.51 546.39 Tm (LangChain, RAG Pipelines, Prompt Engineering) Tj ET
-BT 0.10 0.11 0.14 rg /F2 9 Tf 1 0 0 1 44.00 534.89 Tm (Core CS: ) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 85.00 534.89 Tm (Data Structures & Algorithms, DBMS, OOP, Operating Systems) Tj ET
-BT 0.31 0.33 0.86 rg /F2 9.5 Tf 1 0 0 1 44.00 503.39 Tm (PROJECTS) Tj ET
-0.85 0.86 0.89 RG 0.7 w 44 498.39 m 551.28 498.39 l S
-BT 0.10 0.11 0.14 rg /F2 10 Tf 1 0 0 1 44.00 486.39 Tm (MediConnect — Full Stack Healthcare Platform) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 531.26 486.39 Tm (2026) Tj ET
-BT 0.31 0.33 0.86 rg /F1 8.2 Tf 1 0 0 1 44.00 474.89 Tm (React · Node.js · Express · MongoDB · JWT · Firebase · Gemini API · Google Maps) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 463.39 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 463.39 Tm (Separate patient, doctor and admin dashboards with role-based access control) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 451.89 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 451.89 Tm (JWT auth over httpOnly cookies with bcrypt hashing and doctor approval flow) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 440.39 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 440.39 Tm (Email OTP signup and password reset, plus Google sign-in via Firebase) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 428.89 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 428.89 Tm (Appointment booking, medical history and digital prescriptions) Tj ET
-BT 0.35 0.37 0.42 rg /F1 8.2 Tf 1 0 0 1 44.00 417.39 Tm (Live: medi-connect-two-eta.vercel.app · Code: github.com/Madhav368/MediConnect-) Tj ET
-BT 0.10 0.11 0.14 rg /F2 10 Tf 1 0 0 1 44.00 401.89 Tm (DevHub AI — AI Developer Analytics Dashboard) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 531.26 401.89 Tm (2026) Tj ET
-BT 0.31 0.33 0.86 rg /F1 8.2 Tf 1 0 0 1 44.00 390.39 Tm (React · Redux Toolkit · Node.js · Express · MongoDB · GitHub REST API · LangChain · Gemini API) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 378.89 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 378.89 Tm (Chat with any public repo — RAG over embedded code chunks, answers cite the source files) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 367.39 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 367.39 Tm (LangChain pipeline: fetch the file tree, split into ~1k-char chunks, embed, similarity search) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 355.89 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 355.89 Tm (GitHub analytics: language mix, stars and forks, activity timeline, topic frequency) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 344.39 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 344.39 Tm (AI profile review scoring your GitHub presence, strengths and gaps) Tj ET
-BT 0.35 0.37 0.42 rg /F1 8.2 Tf 1 0 0 1 44.00 332.89 Tm (Live: dev-hub-ai.vercel.app · Code: github.com/Madhav368/DevHub-AI) Tj ET
-BT 0.31 0.33 0.86 rg /F2 9.5 Tf 1 0 0 1 44.00 297.39 Tm (EXPERIENCE) Tj ET
-0.85 0.86 0.89 RG 0.7 w 44 292.39 m 551.28 292.39 l S
-BT 0.10 0.11 0.14 rg /F2 10 Tf 1 0 0 1 44.00 280.39 Tm (Assistant Placement Coordinator) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 490.24 280.39 Tm (2026 — Present) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 44.00 268.89 Tm (NSUT Placement Cell) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 257.39 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 257.39 Tm (Coordinating internship and placement drives across engineering branches) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 245.89 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 245.89 Tm (Managing recruiter communication from first outreach through offer rollout) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 234.39 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 234.39 Tm (Supporting recruitment operations: scheduling, logistics and candidate pipelines) Tj ET
-BT 0.10 0.11 0.14 rg /F2 10 Tf 1 0 0 1 44.00 218.89 Tm (JEE Doubt Solver) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 501.24 218.89 Tm (2025 — 2026) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 44.00 207.39 Tm (Physics Wallah) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 195.89 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 195.89 Tm (Mentored 40+ students preparing for JEE Main and Advanced) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 184.39 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 184.39 Tm (Resolved academic doubts across Physics, Chemistry and Mathematics) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 172.89 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 172.89 Tm (Conducted one-on-one sessions to close conceptual gaps before mock tests) Tj ET
-BT 0.31 0.33 0.86 rg /F2 9.5 Tf 1 0 0 1 44.00 137.39 Tm (ACHIEVEMENTS) Tj ET
-0.85 0.86 0.89 RG 0.7 w 44 132.39 m 551.28 132.39 l S
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 120.39 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 120.39 Tm (1200+ — LeetCode Problems Solved) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 108.89 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 108.89 Tm (99.46% — JEE Main Percentile) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 97.39 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 97.39 Tm (AIR 8615 — All India Rank — JEE Main) Tj ET
-BT 0.31 0.33 0.86 rg /F1 9 Tf 1 0 0 1 48.00 85.89 Tm (•) Tj ET
-BT 0.35 0.37 0.42 rg /F1 9 Tf 1 0 0 1 58.00 85.89 Tm (2 — Full Stack Apps Shipped) Tj ET
+BT 0 0 0 rg /F2 19 Tf 1 0 0 1 40.00 801.89 Tm (Madhav Aggarwal) Tj ET
+BT 0 0 0 rg /F1 9 Tf 1 0 0 1 40.00 787.89 Tm (madhav23aggarwal@gmail.com  |  +91 8054534669  |  New Delhi, India) Tj ET
+BT 0.05 0.28 0.63 rg /F1 9 Tf 1 0 0 1 40.00 776.49 Tm (linkedin.com/in/madhav-aggarwal) Tj ET
+0.05 0.28 0.63 RG 0.5 w 40.00 775.50 m 163.73 775.50 l S
+BT 0 0 0 rg /F1 9 Tf 1 0 0 1 163.73 776.49 Tm (  |  ) Tj ET
+BT 0.05 0.28 0.63 rg /F1 9 Tf 1 0 0 1 174.53 776.49 Tm (github.com/Madhav368) Tj ET
+0.05 0.28 0.63 RG 0.5 w 174.53 775.50 m 260.78 775.50 l S
+BT 0 0 0 rg /F1 9 Tf 1 0 0 1 260.78 776.49 Tm (  |  ) Tj ET
+BT 0.05 0.28 0.63 rg /F1 9 Tf 1 0 0 1 271.58 776.49 Tm (leetcode.com/u/madhavaggarwal23) Tj ET
+0.05 0.28 0.63 RG 0.5 w 271.58 775.50 m 399.30 775.50 l S
+BT 0 0 0 rg /F1 9 Tf 1 0 0 1 399.30 776.49 Tm (  |  ) Tj ET
+BT 0.05 0.28 0.63 rg /F1 9 Tf 1 0 0 1 410.10 776.49 Tm (madhav-portfolio-tau.vercel.app) Tj ET
+0.05 0.28 0.63 RG 0.5 w 410.10 775.50 m 526.57 775.50 l S
+0 0 0 RG 1 w 40 770.49 m 555.28 770.49 l S
+BT 0 0 0 rg /F2 10.2 Tf 1 0 0 1 40.00 755.49 Tm (SUMMARY) Tj ET
+0 0 0 RG 0.8 w 40 752.29 m 555.28 752.29 l S
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 40.00 740.79 Tm (B.Tech Computer Science \(Data Science\) undergraduate at NSUT Delhi with 1200+ DSA problems solved on LeetCode and two ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 40.00 729.39 Tm (production MERN applications shipped end to end. Strong in Java, JavaScript, React, Node.js and Generative AI \(LangChain, RAG, ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 40.00 717.99 Tm (Gemini\). Seeking a software engineering internship where I can own features across the stack.) Tj ET
+BT 0 0 0 rg /F2 10.2 Tf 1 0 0 1 40.00 691.59 Tm (EDUCATION) Tj ET
+0 0 0 RG 0.8 w 40 688.39 m 555.28 688.39 l S
+BT 0 0 0 rg /F2 10 Tf 1 0 0 1 40.00 676.89 Tm (Netaji Subhas University of Technology \(NSUT\)) Tj ET
+BT 0 0 0 rg /F2 10 Tf 1 0 0 1 466.94 676.89 Tm (Nov 2024 – Jun 2028) Tj ET
+BT 0 0 0 rg /F3 9.3 Tf 1 0 0 1 40.00 665.49 Tm (B.Tech, Computer Science & Engineering \(Data Science\)) Tj ET
+BT 0 0 0 rg /F3 9.3 Tf 1 0 0 1 491.47 665.49 Tm (New Delhi, India) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 654.09 Tm (•) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 59.00 654.09 Tm (CGPA: 8.15 / 10.0) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 130.55 654.09 Tm ( — consistent across semesters.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 642.69 Tm (•) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 59.00 642.69 Tm (Relevant Coursework:) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 148.62 642.69 Tm ( Data Structures & Algorithms, DBMS, Operating Systems, Object-Oriented Programming.) Tj ET
+BT 0 0 0 rg /F2 10.2 Tf 1 0 0 1 40.00 616.29 Tm (TECHNICAL SKILLS) Tj ET
+0 0 0 RG 0.8 w 40 613.09 m 555.28 613.09 l S
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 40.00 601.59 Tm (Languages:) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 85.99 601.59 Tm ( Java, JavaScript \(ES6+\), C++, HTML5, CSS3) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 40.00 590.19 Tm (Frontend:) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 80.30 590.19 Tm ( React, Redux Toolkit, Tailwind CSS, Responsive Design, REST integration) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 40.00 578.79 Tm (Backend:) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 77.72 578.79 Tm ( Node.js, Express.js, REST APIs, JWT Authentication, bcrypt, Role-Based Access Control) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 40.00 567.39 Tm (Databases & Cloud:) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 120.08 567.39 Tm ( MongoDB, Mongoose, Firebase Auth, Vercel, Render) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 40.00 555.99 Tm (AI / GenAI:) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 87.53 555.99 Tm ( LangChain, RAG pipelines, Vector embeddings, Gemini API, Prompt Engineering) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 40.00 544.59 Tm (Core CS:) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 76.93 544.59 Tm ( Data Structures & Algorithms, DBMS, Operating Systems, OOP) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 40.00 533.19 Tm (Tools:) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 64.80 533.19 Tm ( Git, GitHub, Postman, VS Code, npm) Tj ET
+BT 0 0 0 rg /F2 10.2 Tf 1 0 0 1 40.00 506.79 Tm (PROJECTS) Tj ET
+0 0 0 RG 0.8 w 40 503.59 m 555.28 503.59 l S
+BT 0 0 0 rg /F2 10 Tf 1 0 0 1 40.00 492.09 Tm (MediConnect) Tj ET
+BT 0 0 0 rg /F1 10 Tf 1 0 0 1 97.77 492.09 Tm ( — Full-Stack Healthcare Platform) Tj ET
+BT 0.05 0.28 0.63 rg /F1 9 Tf 1 0 0 1 513.48 492.09 Tm (Live) Tj ET
+0.05 0.28 0.63 RG 0.5 w 513.48 491.10 m 529.98 491.10 l S
+BT 0 0 0 rg /F1 9 Tf 1 0 0 1 529.98 492.09 Tm ( | ) Tj ET
+BT 0.05 0.28 0.63 rg /F1 9 Tf 1 0 0 1 536.28 492.09 Tm (Code) Tj ET
+0.05 0.28 0.63 RG 0.5 w 536.28 491.10 m 555.28 491.10 l S
+BT 0 0 0 rg /F3 9 Tf 1 0 0 1 40.00 480.69 Tm (Tech Stack: React, Node.js, Express, MongoDB, JWT, Firebase, Gemini API, Google Maps API) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 469.29 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 469.29 Tm (Built and deployed a role-based healthcare platform with ) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 273.37 469.29 Tm (three separate dashboards) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 378.25 469.29 Tm ( \(patient, doctor, admin\) covering appointment ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 457.89 Tm (booking, medical history, digital prescriptions, medicine ordering and insurance claims.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 446.49 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 446.49 Tm (Secured the API with ) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 141.14 446.49 Tm (JWT over httpOnly cookies) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 250.93 446.49 Tm (, bcrypt password hashing, email-OTP verification, Google Sign-In via Firebase ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 435.09 Tm (and an admin approval gate for doctor onboarding.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 423.69 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 423.69 Tm (Integrated the ) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 112.72 423.69 Tm (Gemini API) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 160.51 423.69 Tm ( to explain prescriptions in plain Hindi or English, and Google Geocoding + Places to surface nearby ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 412.29 Tm (hospitals by city or coordinates.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 400.89 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 400.89 Tm (Shipped to production on ) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 155.62 400.89 Tm (Vercel \(client\) and Render \(API\)) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 285.27 400.89 Tm ( with environment-scoped configuration and CORS-hardened endpoints.) Tj ET
+BT 0 0 0 rg /F2 10 Tf 1 0 0 1 40.00 386.49 Tm (DevHub AI) Tj ET
+BT 0 0 0 rg /F1 10 Tf 1 0 0 1 89.17 386.49 Tm ( — AI Developer Analytics Dashboard) Tj ET
+BT 0.05 0.28 0.63 rg /F1 9 Tf 1 0 0 1 513.48 386.49 Tm (Live) Tj ET
+0.05 0.28 0.63 RG 0.5 w 513.48 385.50 m 529.98 385.50 l S
+BT 0 0 0 rg /F1 9 Tf 1 0 0 1 529.98 386.49 Tm ( | ) Tj ET
+BT 0.05 0.28 0.63 rg /F1 9 Tf 1 0 0 1 536.28 386.49 Tm (Code) Tj ET
+0.05 0.28 0.63 RG 0.5 w 536.28 385.50 m 555.28 385.50 l S
+BT 0 0 0 rg /F3 9 Tf 1 0 0 1 40.00 375.09 Tm (Tech Stack: React, Redux Toolkit, Node.js, Express, MongoDB, LangChain, GitHub REST API, Gemini API) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 363.69 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 363.69 Tm (Engineered a ) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 110.13 363.69 Tm (LangChain RAG pipeline) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 211.94 363.69 Tm ( that walks a public repository tree, splits source files into ~1,000-character chunks, embeds ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 352.29 Tm (them and answers natural-language questions with citations back to the exact file.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 340.89 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 340.89 Tm (Built a GitHub analytics layer over the REST API surfacing language mix, stars and forks, activity timeline and topic frequency, ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 329.49 Tm (with an AI review scoring profile strengths and gaps.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 318.09 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 318.09 Tm (Added ) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 86.12 318.09 Tm (resume PDF parsing with an ATS-style review) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 270.04 318.09 Tm (, skill-gap analysis against a target role and a phased learning roadmap ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 306.69 Tm (generated by Gemini.) Tj ET
+BT 0 0 0 rg /F2 10.2 Tf 1 0 0 1 40.00 280.29 Tm (EXPERIENCE & LEADERSHIP) Tj ET
+0 0 0 RG 0.8 w 40 277.09 m 555.28 277.09 l S
+BT 0 0 0 rg /F2 10 Tf 1 0 0 1 40.00 265.59 Tm (NSUT Placement Cell) Tj ET
+BT 0 0 0 rg /F2 10 Tf 1 0 0 1 493.07 265.59 Tm (2026 – Present) Tj ET
+BT 0 0 0 rg /F3 9.3 Tf 1 0 0 1 40.00 254.19 Tm (Assistant Placement Coordinator) Tj ET
+BT 0 0 0 rg /F3 9.3 Tf 1 0 0 1 491.47 254.19 Tm (New Delhi, India) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 242.79 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 242.79 Tm (Coordinate internship and placement drives across engineering branches, owning recruiter communication from first outreach to ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 231.39 Tm (offer rollout.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 219.99 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 219.99 Tm (Run drive operations end to end: interview scheduling, candidate pipelines and day-of logistics for visiting companies.) Tj ET
+BT 0 0 0 rg /F2 10 Tf 1 0 0 1 40.00 205.59 Tm (Physics Wallah) Tj ET
+BT 0 0 0 rg /F2 10 Tf 1 0 0 1 505.28 205.59 Tm (2025 – 2026) Tj ET
+BT 0 0 0 rg /F3 9.3 Tf 1 0 0 1 40.00 194.19 Tm (JEE Doubt Solver \(Mentor\)) Tj ET
+BT 0 0 0 rg /F3 9.3 Tf 1 0 0 1 527.39 194.19 Tm (Remote) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 182.79 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 182.79 Tm (Mentored ) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 97.48 182.79 Tm (40+ JEE Main and Advanced aspirants) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 253.42 182.79 Tm (, resolving Physics, Chemistry and Mathematics doubts through one-on-one ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 171.39 Tm (sessions.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 159.99 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 159.99 Tm (Diagnosed recurring conceptual gaps before mock tests and rebuilt explanations from first principles to close them.) Tj ET
+BT 0 0 0 rg /F2 10.2 Tf 1 0 0 1 40.00 133.59 Tm (ACHIEVEMENTS) Tj ET
+0 0 0 RG 0.8 w 40 130.39 m 555.28 130.39 l S
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 118.89 Tm (•) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 59.00 118.89 Tm (1200+ DSA problems solved on LeetCode) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 223.17 118.89 Tm ( across arrays, strings, trees, graphs and dynamic programming, with a consistent daily ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 107.49 Tm (solving streak.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 96.09 Tm (•) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 59.00 96.09 Tm (JEE Main 2024: 99.46 percentile \(AIR 8615\)) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 234.91 96.09 Tm ( — top 0.54% of approximately 1.2 million candidates.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 84.69 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 84.69 Tm (Shipped ) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 91.81 84.69 Tm (2 full-stack applications to production) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 242.69 84.69 Tm ( with live AI integrations, authentication and third-party API workflows.) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 50.00 73.29 Tm (•) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 73.29 Tm (Designed and deployed a ) Tj ET
+BT 0 0 0 rg /F2 9.3 Tf 1 0 0 1 155.08 73.29 Tm (personal portfolio) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 226.12 73.29 Tm ( \(React 19, Vite, Tailwind CSS\) on Vercel with code-splitting, self-hosted fonts, SEO ) Tj ET
+BT 0 0 0 rg /F1 9.3 Tf 1 0 0 1 59.00 61.89 Tm (metadata and accessible, keyboard-navigable UI.) Tj ET
 endstream
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
 endobj
 7 0 obj
-<< /Title (Madhav Aggarwal — Resume) /Author (Madhav Aggarwal) /Subject (Software Engineer Resume) /Creator (portfolio/scripts/generate-resume.mjs) >>
+<< /Title (Madhav Aggarwal — Resume) /Author (Madhav Aggarwal) /Subject (Software Engineer Resume) /Keywords (Software Engineer, Full Stack Developer, MERN, React, Node.js, Java, DSA, GenAI) /Creator (portfolio/scripts/generate-resume.mjs) >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [39.00 773.99 164.73 783.51] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/madhav-aggarwal-b6a46a323/) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [173.53 773.99 261.78 783.51] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Madhav368) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [270.58 773.99 400.30 783.51] /Border [0 0 0] /A << /S /URI /URI (https://leetcode.com/u/madhavaggarwal23/) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [409.10 773.99 527.57 783.51] /Border [0 0 0] /A << /S /URI /URI (https://madhav-portfolio-tau.vercel.app) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [512.48 489.59 530.98 499.11] /Border [0 0 0] /A << /S /URI /URI (https://medi-connect-two-eta.vercel.app/) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [535.28 489.59 556.28 499.11] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Madhav368/MediConnect-) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [512.48 383.99 530.98 393.51] /Border [0 0 0] /A << /S /URI /URI (https://dev-hub-ai.vercel.app/) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [535.28 383.99 556.28 393.51] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Madhav368/DevHub-AI) >> >>
+endobj
+16 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding >>
+endobj
+17 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-BoldItalic /Encoding /WinAnsiEncoding >>
 endobj
 xref
-0 8
+0 18
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000257 00000 n 
-0000008118 00000 n 
-0000008215 00000 n 
-0000008317 00000 n 
+0000000343 00000 n 
+0000012172 00000 n 
+0000012271 00000 n 
+0000012369 00000 n 
+0000012627 00000 n 
+0000012806 00000 n 
+0000012960 00000 n 
+0000013127 00000 n 
+0000013293 00000 n 
+0000013460 00000 n 
+0000013628 00000 n 
+0000013785 00000 n 
+0000013950 00000 n 
+0000014051 00000 n 
 trailer
-<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+<< /Size 18 /Root 1 0 R /Info 7 0 R >>
 startxref
-8483
+14156
 %%EOF
