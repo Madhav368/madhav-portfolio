@@ -7,7 +7,13 @@
  *
  * `**bold**` inside any bullet renders bold in the PDF.
  * Run `npm run resume` after editing to regenerate the PDF.
+ *
+ * Portfolio URL is taken from `profile.siteUrl` so the PDF and the live site
+ * never show different Vercel links.
  */
+import { profile } from './portfolio.js'
+
+const portfolioHost = profile.siteUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')
 
 export const resume = {
   name: 'Madhav Aggarwal',
@@ -20,7 +26,7 @@ export const resume = {
       { label: 'linkedin.com/in/madhav-aggarwal', url: 'https://www.linkedin.com/in/madhav-aggarwal-b6a46a323/' },
       { label: 'github.com/Madhav368', url: 'https://github.com/Madhav368' },
       { label: 'leetcode.com/u/madhavaggarwal23', url: 'https://leetcode.com/u/madhavaggarwal23/' },
-      { label: 'madhav-portfolio-tau.vercel.app', url: 'https://madhav-portfolio-tau.vercel.app' },
+      { label: portfolioHost, url: profile.siteUrl },
     ],
   },
 
