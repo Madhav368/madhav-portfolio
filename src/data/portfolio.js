@@ -4,8 +4,9 @@
  * whole portfolio can be re-pointed at a different person by editing this file.
  *
  * ─────────────────────────────────────────────────────────────────────────────
- *  ⚠ `profile.siteUrl` is still a placeholder — set it to the real domain
- *    after the first deploy (and mirror it in index.html + sitemap.xml).
+ *  Note: `profile.siteUrl` is mirrored in index.html (canonical, Open Graph,
+ *  JSON-LD), public/sitemap.xml and public/robots.txt. Change all four if the
+ *  site ever moves to a custom domain.
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
@@ -26,7 +27,7 @@ export const profile = {
   leetcodeUser: 'madhavaggarwal23',
   // Served straight out of /public — swap the file, keep the path.
   resume: '/Madhav_Aggarwal_Resume.pdf',
-  siteUrl: 'https://madhavaggarwal.vercel.app',
+  siteUrl: 'https://madhav-portfolio-tau.vercel.app',
 }
 
 export const navLinks = [
